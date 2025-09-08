@@ -1,0 +1,54 @@
+body {
+    background-image: url(https://backgroundabstract.com/wp-content/uploads/edd/2022/02/5594016-e1656071131636.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+
+    padding: 20% 10%;
+    text-align: center;
+}
+
+h1 {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+h2 {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+p {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+li { 
+
+     font-family: "Asimovian", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+
+}
+
+th {
+
+    font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+
+td {
+
+     font-family: "Asimovian", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+
+}
